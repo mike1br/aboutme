@@ -9,21 +9,29 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        ZStack {
-            LinearGradient(gradient: Gradient(colors: [.pink, .red]), startPoint: .top, endPoint: .bottom)
-                .ignoresSafeArea()
+        VStack {
+            ZStack {
+                LinearGradient(gradient: Gradient(colors: [.pink, .red]), startPoint: .top, endPoint: .bottom)
+                    .frame(width: 900, height: 900)
+                    .ignoresSafeArea()
                 
-           Image("bread")
-                .resizable()
-                .frame(width: 200, height: 200)
-                .padding(10)
+             
                 
-                            Text("Michael Braswell")
-                .foregroundStyle(Color(.systemBlue))
-                .padding(100)
+                Text("Michael Braswell")
+                    .foregroundStyle(Color(.systemBlue))
+                    .padding(-200)
+                Spacer()
+                Text("I am Michael and I like playing nba 2k26. \n I also like watching youtube and netflix. \n I don't like doing homework.")
+                    .foregroundStyle(Color(.systemBlue))
+                    .padding(3)
+                Image("bread")
+                    .resizable()
+                    .frame(width: 300, height: 300)
+                    .padding(100)
+            }
+            
+            .padding()
         }
-       
-        .padding()
     }
 }
 
